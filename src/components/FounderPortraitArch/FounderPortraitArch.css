@@ -1,0 +1,25 @@
+@reference "../../index.css";
+
+.founderportraitarch__utility-001 {
+  @apply absolute inset-y-4 left-0 w-[74%] rounded-[28px] bg-[var(--deep)];
+}
+
+.founderportraitarch__utility-002 {
+  @apply absolute left-2 top-6 h-32 w-32 opacity-50;
+}
+
+.founderportraitarch__utility-003 {
+  @apply relative ml-4 mr-1 aspect-[3/3.6] overflow-hidden border-[5px] border-[var(--gold)] bg-[var(--deep-2)] shadow-xl sm:ml-6;
+}
+
+.founderportraitarch__utility-004 {
+  @apply flex h-full w-full items-center justify-center px-6 text-center font-medium text-[var(--gold-2)];
+}
+
+.founderportraitarch__utility-005 {
+  @apply pointer-events-none absolute inset-2.5 border border-[var(--gold-2)]/40;
+}
+
+.founderportraitarch__utility-006 {
+  @apply relative mx-auto w-full max-w-[360px];
+}

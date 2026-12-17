@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="qha-bg" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065F46" />
+      <stop offset="100%" stop-color="#042F24" />
+    </linearGradient>
+    <linearGradient id="qha-gold" x1="16" y1="15" x2="32" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1DD96" />
+      <stop offset="100%" stop-color="#C9A227" />
+    </linearGradient>
+  </defs>
+
+  <!-- Pointed Islamic geometric arch badge -->
+  <path
+    d="M24 3 C31.8 8.2 40 14.2 40 24.5 V38.5 C40 41 38 43 35.5 43 H12.5 C10 43 8 41 8 38.5 V24.5 C8 14.2 16.2 8.2 24 3 Z"
+    fill="url(#qha-bg)"
+    stroke="#E9D48A"
+    stroke-width="2"
+  />
+
+  <!-- Apex geometric diamond -->
+  <path d="M24 9 L26.3 12 L24 15 L21.7 12 Z" fill="#F1DD96" />
+
+  <!-- Rising horizon arc -->
+  <path
+    d="M16.5 26 A7.5 7.5 0 0 1 31.5 26 Z"
+    fill="url(#qha-gold)"
+  />
+  <line
+    x1="12.5"
+    y1="26"
+    x2="35.5"
+    y2="26"
+    stroke="#F1DD96"
+    stroke-width="1.6"
+    stroke-linecap="round"
+  />
+
+  <!-- Open Quran pages -->
+  <path
+    d="M24 35.2 C21.2 33.4 17 32.8 13 33.4 V25.8 C17 25.2 21 26.2 24 28.6 Z"
+    fill="#FFFDF7"
+  />
+  <path
+    d="M24 35.2 C26.8 33.4 31 32.8 35 33.4 V25.8 C31 25.2 27 26.2 24 28.6 Z"
+    fill="#F3FAF6"
+  />
+  <line
+    x1="24"
+    y1="28.6"
+    x2="24"
+    y2="35.4"
+    stroke="#064E3B"
+    stroke-width="1.4"
+    stroke-linecap="round"
+  />
+
+  <!-- Quran stand / horizon cradle -->
+  <path
+    d="M12 35.8 Q24 39.8 36 35.8"
+    stroke="#E9D48A"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>

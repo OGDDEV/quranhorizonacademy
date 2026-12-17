@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#064E3B" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      imagesrcset="/assets/media/hero-class-480.avif 480w, /assets/media/hero-class-800.avif 800w, /assets/media/hero-class-1000.avif 1000w"
+      imagesizes="(min-width: 1024px) 490px, (min-width: 640px) 490px, 92vw"
+    />
+    <title>Quran Horizon Academy | Quran &amp; Arabic Learning</title>
+    <meta
+      name="description"
+      content="Quran Horizon Academy: Quran reading, memorisation (Hifz), Tajweed and Arabic language tutoring."
+    />
+    <meta property="og:title" content="Quran Horizon Academy | Quran & Arabic Learning" />
+    <meta
+      property="og:description"
+      content="Begin your journey with the Quran. Structured Quran reading, Hifz, Tajweed, and Arabic language programmes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("qha_theme");
+          if (saved === "emerald") saved = "bright";
+          if (saved === "night") saved = "dark";
+          var theme =
+            saved === "bright" || saved === "dark" || saved === "sand"
+              ? saved
+              : window.matchMedia &&
+                window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "bright";
+          document.documentElement.setAttribute("data-theme", theme);
+          if (theme === "dark") {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

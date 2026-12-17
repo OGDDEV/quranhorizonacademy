@@ -1,0 +1,6 @@
+@reference "../../index.css";
+
+.app-link {
+  color: inherit;
+  text-decoration: inherit;
+}

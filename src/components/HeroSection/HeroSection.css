@@ -1,0 +1,113 @@
+@reference "../../index.css";
+
+.hero-section {
+  @apply relative overflow-hidden bg-gradient-to-b from-[var(--hero-from)] via-[var(--hero-via)] to-[var(--surface)] pb-20 pt-10 sm:pb-24 sm:pt-14;
+}
+
+.hero-section__background-pattern {
+  @apply pointer-events-none absolute inset-0 opacity-60;
+}
+
+.hero-section__container {
+  @apply relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[1.06fr_0.94fr] lg:gap-12;
+}
+
+.hero-section__eyebrow {
+  @apply text-xs font-extrabold uppercase tracking-[0.2em] text-[var(--green-text)];
+}
+
+.hero-section__title {
+  @apply mt-4 max-w-xl text-[clamp(2.3rem,5.2vw,3.95rem)] font-bold leading-[1.05] text-[var(--ink)] [text-wrap:balance];
+}
+
+.hero-section__title-highlight {
+  @apply relative inline-block text-[var(--green-text)];
+}
+
+.hero-section__title-underline {
+  @apply absolute -bottom-2 left-0 w-full;
+}
+
+.hero-section__intro {
+  @apply mt-6 max-w-xl text-base leading-relaxed text-[var(--muted)];
+}
+
+.hero-section__actions {
+  @apply mt-7 flex flex-wrap items-center gap-3;
+}
+
+.hero-section__action-primary {
+  @apply inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-full bg-[var(--green)] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-emerald-950/20 transition-colors hover:bg-[var(--deep)];
+}
+
+.hero-section__action-secondary {
+  @apply inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-full border border-[var(--line)] bg-[var(--surface-card)] px-5 py-3 text-sm font-bold text-[var(--heading-accent)] transition-colors hover:border-[var(--green)] hover:bg-[var(--mint)];
+}
+
+.hero-section__icon {
+  @apply text-[var(--green-text)];
+}
+
+.hero-section__features {
+  @apply mt-8 flex flex-wrap items-center gap-y-3 border-t border-[var(--line)] pt-6 text-sm font-semibold text-[var(--ink)];
+}
+
+.hero-section__feature-first {
+  @apply flex items-center gap-2 pr-5;
+}
+
+.hero-section__feature-separator {
+  @apply hidden h-4 w-px bg-[var(--line)] sm:block;
+}
+
+.hero-section__feature-middle {
+  @apply flex items-center gap-2 pr-5 sm:px-5;
+}
+
+.hero-section__feature-last {
+  @apply flex items-center gap-2 sm:pl-5;
+}
+
+.hero-section__visual {
+  @apply relative mx-auto w-full max-w-[490px];
+}
+
+.hero-section__visual-outline {
+  @apply pointer-events-none absolute -inset-3 border border-[var(--gold)]/45;
+}
+
+.hero-section__image-card {
+  @apply relative overflow-hidden border-[5px] border-[var(--gold)] bg-[var(--deep)] shadow-2xl shadow-emerald-950/20;
+}
+
+.hero-section__image {
+  @apply aspect-[4/4.05] w-full object-cover object-[25%_45%];
+}
+
+.hero-section__image-overlay {
+  @apply pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[var(--deep-2)]/85 via-[var(--deep-2)]/30 to-transparent;
+}
+
+.hero-section__image-caption {
+  @apply absolute inset-x-5 bottom-4 flex items-end justify-between text-white;
+}
+
+.hero-section__arabic-word {
+  @apply text-2xl font-bold leading-none text-[var(--gold-2)];
+}
+
+.hero-section__image-caption-text {
+  @apply mt-1 text-xs font-medium text-emerald-100;
+}
+
+.hero-section__image-badge {
+  @apply text-xs font-semibold tracking-wide text-[var(--gold-2)];
+}
+
+.hero-section__wave {
+  @apply pointer-events-none absolute inset-x-0 bottom-0;
+}
+
+.hero-section__wave-svg {
+  @apply block h-[54px] w-full sm:h-[74px];
+}

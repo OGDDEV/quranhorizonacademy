@@ -1,0 +1,5 @@
+@reference "../../index.css";
+
+.responsive-picture__frame {
+  display: contents;
+}

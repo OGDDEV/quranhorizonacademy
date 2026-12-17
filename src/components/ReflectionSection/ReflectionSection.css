@@ -1,0 +1,145 @@
+@reference "../../index.css";
+
+.reflectionsection__utility-001 {
+  @apply bg-[var(--mint)]/45 py-14 sm:py-18;
+}
+
+.reflectionsection__utility-002 {
+  @apply mx-auto max-w-6xl space-y-8 px-4 sm:px-6;
+}
+
+.reflectionsection__utility-003 {
+  @apply flex flex-col items-center justify-between gap-5 text-center md:flex-row md:text-left;
+}
+
+.reflectionsection__utility-004 {
+  @apply text-xs font-extrabold uppercase tracking-[0.22em] text-[var(--green-text)];
+}
+
+.reflectionsection__utility-005 {
+  @apply mt-2 text-[clamp(1.65rem,3.6vw,2.35rem)] font-bold leading-tight text-[var(--ink)] [text-wrap:balance];
+}
+
+.reflectionsection__utility-006 {
+  @apply inline-flex items-center gap-1 rounded-full border border-[var(--line)] bg-[var(--surface-card)] p-1 shadow-sm;
+}
+
+.reflectionsection__utility-007 {
+  @apply rounded-[26px] border border-[var(--gold)]/70 bg-[var(--surface-card)] p-2 shadow-lg shadow-emerald-950/10;
+}
+
+.reflectionsection__utility-008 {
+  @apply relative overflow-hidden rounded-[20px] bg-[var(--deep)] px-4 py-5 text-white sm:px-8 sm:py-6;
+}
+
+.reflectionsection__utility-009 {
+  @apply pointer-events-none absolute inset-0 opacity-35;
+}
+
+.reflectionsection__utility-010 {
+  @apply relative mx-auto max-w-2xl rounded-[14px] border border-[var(--gold)]/60 bg-[var(--deep)]/90 px-4 py-4 text-center backdrop-blur-[2px] sm:px-6 sm:py-5;
+}
+
+.reflectionsection__utility-011 {
+  @apply flex flex-wrap items-center justify-center gap-2 text-xs font-semibold text-[var(--gold-2)];
+}
+
+.reflectionsection__utility-012 {
+  @apply mt-2.5;
+}
+
+.reflectionsection__utility-013 {
+  @apply text-[clamp(1.5rem,3vw,2.15rem)] font-bold leading-[1.6] text-white;
+}
+
+.reflectionsection__utility-014 {
+  @apply mx-auto mt-2.5 max-w-xl text-base leading-snug text-emerald-50 sm:text-lg;
+}
+
+.reflectionsection__utility-015 {
+  @apply mt-1.5 text-xs font-semibold tracking-wide text-[var(--gold-2)];
+}
+
+.reflectionsection__utility-016 {
+  @apply mx-auto mt-2.5 max-w-lg border-t border-white/15 pt-2.5 text-xs leading-relaxed text-emerald-100 sm:text-sm;
+}
+
+.reflectionsection__utility-017 {
+  @apply relative mx-auto mt-4 flex max-w-2xl flex-wrap items-center justify-between gap-3;
+}
+
+.reflectionsection__utility-018 {
+  @apply inline-flex min-h-10 items-center gap-1.5 whitespace-nowrap rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-white/20;
+}
+
+.reflectionsection__utility-019 {
+  @apply flex items-center gap-1.5;
+}
+
+.reflectionsection__utility-020 {
+  @apply overflow-hidden rounded-[24px] border border-[var(--line)] bg-[var(--surface-card)] p-2 shadow-md shadow-emerald-950/10;
+}
+
+.reflectionsection__utility-021 {
+  @apply relative overflow-hidden rounded-[18px] bg-[#031F16] md:min-h-[320px];
+}
+
+.reflectionsection__utility-022 {
+  @apply aspect-[3/2] w-full overflow-hidden md:aspect-auto md:absolute md:inset-0;
+}
+
+.reflectionsection__utility-023 {
+  @apply h-full w-full object-cover object-[68%_center];
+}
+
+.reflectionsection__utility-024 {
+  @apply pointer-events-none hidden md:block md:absolute md:inset-0 bg-gradient-to-r from-[#031F16] via-[#031F16]/88 via-48% to-transparent;
+}
+
+.reflectionsection__utility-025 {
+  @apply relative flex flex-col justify-center bg-[#031F16] px-6 py-7 text-white md:max-w-[54%] md:bg-transparent md:px-10 md:py-10;
+}
+
+.reflectionsection__utility-026 {
+  @apply text-xs font-bold uppercase tracking-[0.18em] text-[var(--gold-2)];
+}
+
+.reflectionsection__utility-027 {
+  @apply mt-3 text-[clamp(1.85rem,3.4vw,2.65rem)] font-bold leading-[1.55] text-white;
+}
+
+.reflectionsection__utility-028 {
+  @apply mt-2 text-xl font-semibold leading-snug text-emerald-50 sm:text-2xl;
+}
+
+.reflectionsection__utility-029 {
+  @apply mt-2 text-xs font-semibold text-[var(--gold-2)] sm:text-sm;
+}
+
+.reflectionsection__utility-030 {
+  @apply mt-4 max-w-md border-t border-white/15 pt-3 text-sm leading-relaxed text-emerald-100;
+}
+
+.reflectionsection__utility-031 {
+  @apply inline-flex min-h-10 items-center gap-2 whitespace-nowrap shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-colors sm:px-5 sm:text-sm;
+}
+
+.reflectionsection__utility-033 {
+  @apply bg-[var(--green)] text-white shadow-sm;
+}
+
+.reflectionsection__utility-034 {
+  @apply text-[var(--heading-accent)] hover:bg-[var(--mint)];
+}
+
+.reflectionsection__utility-036 {
+  @apply h-9 min-w-9 rounded-full px-3 text-xs font-bold transition-colors;
+}
+
+.reflectionsection__utility-037 {
+  @apply bg-[var(--gold-2)] text-[#041D15];
+}
+
+.reflectionsection__utility-038 {
+  @apply bg-white/10 text-emerald-100 hover:bg-white/20;
+}

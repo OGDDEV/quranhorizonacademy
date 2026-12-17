@@ -1,0 +1,207 @@
+@reference "../../index.css";
+
+@import "../page-shell.css";
+
+.admissions-page {
+  background-color: color-mix(in srgb, var(--mint) 45%, transparent);
+}
+
+.admissions__utility-002 {
+  @apply border-b border-[var(--line)] bg-gradient-to-b from-[var(--hero-from)] to-[var(--surface)] py-10 sm:py-12;
+}
+
+.admissions__utility-003 {
+  @apply mx-auto max-w-7xl px-4 sm:px-6;
+}
+
+.admissions__utility-004 {
+  @apply text-xs font-semibold text-[var(--muted)];
+}
+
+.admissions__utility-005 {
+  @apply hover:text-[var(--ink)];
+}
+
+.admissions__utility-006 {
+  @apply mx-2;
+}
+
+.admissions__utility-007 {
+  @apply text-[var(--heading-accent)];
+}
+
+.admissions__utility-008 {
+  @apply mt-4 text-[clamp(2rem,4.5vw,3.1rem)] font-bold leading-tight text-[var(--ink)];
+}
+
+.admissions__utility-009 {
+  @apply mt-2 max-w-2xl text-base text-[var(--muted)];
+}
+
+.admissions__utility-010 {
+  @apply py-12 sm:py-16;
+}
+
+.admissions__utility-011 {
+  @apply mx-auto grid max-w-7xl items-start gap-10 px-4 sm:px-6 lg:grid-cols-[0.85fr_1.15fr];
+}
+
+.admissions__utility-012 {
+  @apply lg:sticky lg:top-24;
+}
+
+.admissions__utility-013 {
+  @apply inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.18em] text-[var(--green-text)];
+}
+
+.admissions__utility-014 {
+  @apply mt-3 text-[clamp(1.75rem,3.6vw,2.6rem)] font-bold leading-[1.1] text-[var(--ink)];
+}
+
+.admissions__utility-015 {
+  @apply text-[var(--green-text)];
+}
+
+.admissions__utility-016 {
+  @apply mt-4 max-w-md text-[15px] leading-relaxed text-[var(--muted)];
+}
+
+.admissions__utility-017 {
+  @apply font-semibold text-[var(--heading-accent)];
+}
+
+.admissions__utility-018 {
+  @apply mt-7 space-y-4;
+}
+
+.admissions__utility-019 {
+  @apply flex items-start gap-3;
+}
+
+.admissions__utility-020 {
+  @apply grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[var(--green)] text-sm font-bold text-white shadow-sm;
+}
+
+.admissions__utility-021 {
+  @apply text-sm font-bold text-[var(--ink)];
+}
+
+.admissions__utility-022 {
+  @apply text-xs text-[var(--muted)];
+}
+
+.admissions__utility-023 {
+  @apply mt-7 inline-flex items-center gap-2 rounded-xl border border-[var(--line)] bg-[var(--surface-card)] px-4 py-3 text-xs font-medium text-[var(--heading-accent)];
+}
+
+.admissions__utility-024 {
+  @apply shrink-0 text-[var(--green-text)];
+}
+
+.admissions__utility-025 {
+  @apply space-y-5 rounded-[26px] border border-[var(--line)] bg-[var(--surface-card)] p-6 shadow-xl shadow-emerald-950/10 sm:p-8;
+}
+
+.admissions__utility-026 {
+  @apply text-xs font-extrabold uppercase tracking-[0.18em] text-[var(--green-text)];
+}
+
+.admissions__utility-027 {
+  @apply mt-1 text-2xl font-bold text-[var(--ink)];
+}
+
+.admissions__utility-028 {
+  @apply grid gap-4 sm:grid-cols-2;
+}
+
+.admissions__utility-029 {
+  @apply flex flex-col gap-1.5;
+}
+
+.admissions__utility-030 {
+  @apply text-xs font-bold text-[var(--heading-accent)];
+}
+
+.admissions__utility-031 {
+  @apply text-xs font-medium text-red-700 dark:text-red-300;
+}
+
+.admissions__utility-032 {
+  @apply flex flex-col gap-1.5 sm:col-span-2;
+}
+
+.admissions__utility-034 {
+  @apply text-[11px] text-[var(--muted)];
+}
+
+.admissions__utility-035 {
+  @apply resize-y;
+}
+
+.admissions__utility-036 {
+  @apply flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-[var(--muted)];
+}
+
+.admissions__utility-037 {
+  @apply mt-1 h-4 w-4 shrink-0 accent-[var(--green)];
+}
+
+.admissions__utility-038 {
+  @apply mt-1.5 pl-7 text-xs font-medium text-red-700 dark:text-red-300;
+}
+
+.admissions__utility-039 {
+  @apply flex items-start gap-2.5 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm font-medium text-amber-900 dark:border-amber-700/60 dark:bg-amber-950/60 dark:text-amber-200;
+}
+
+.admissions__utility-040 {
+  @apply mt-0.5 shrink-0;
+}
+
+.admissions__utility-041 {
+  @apply flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--green)] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/15 transition-colors hover:bg-[var(--deep)];
+}
+
+.admissions__utility-042 {
+  @apply space-y-3 rounded-2xl border border-[var(--green)]/40 bg-[var(--mint)] p-4;
+}
+
+.admissions__utility-043 {
+  @apply flex items-center justify-between gap-2;
+}
+
+.admissions__utility-044 {
+  @apply text-xs font-extrabold uppercase tracking-[0.14em] text-[var(--heading-accent)];
+}
+
+.admissions__utility-045 {
+  @apply text-xs font-bold text-[var(--muted)] underline underline-offset-2 hover:text-[var(--ink)];
+}
+
+.admissions__utility-046 {
+  @apply whitespace-pre-wrap rounded-xl border border-[var(--line)] bg-[var(--surface-elevated)] p-3 font-sans text-xs leading-relaxed text-[var(--ink)];
+}
+
+.admissions__utility-047 {
+  @apply flex flex-wrap gap-2.5;
+}
+
+.admissions__utility-048 {
+  @apply inline-flex min-h-11 flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[var(--green)] px-5 py-2.5 text-sm font-bold text-white shadow-md transition-colors hover:bg-[var(--deep)];
+}
+
+.admissions__utility-049 {
+  @apply inline-flex min-h-11 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-[var(--line)] bg-[var(--surface-card)] px-4 py-2.5 text-xs font-bold text-[var(--heading-accent)] transition-colors hover:bg-[var(--cream)];
+}
+
+.admissions__utility-050 {
+  @apply text-center text-xs text-[var(--muted)];
+}
+
+.admissions__utility-051 {
+  @apply font-semibold text-[var(--heading-accent)] underline underline-offset-2 hover:text-[var(--green-text)];
+}
+
+.admissions__utility-052 {
+  @apply !border-red-500 dark:!border-red-400;
+}

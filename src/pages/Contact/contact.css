@@ -1,0 +1,191 @@
+@reference "../../index.css";
+
+@import "../page-shell.css";
+
+.contact__utility-001 {
+  @apply border-b border-[var(--line)] bg-gradient-to-b from-[var(--hero-from)] to-[var(--surface)] py-12 sm:py-16;
+}
+
+.contact__utility-002 {
+  @apply mx-auto max-w-6xl px-4 sm:px-6;
+}
+
+.contact__utility-003 {
+  @apply text-xs font-semibold text-[var(--muted)];
+}
+
+.contact__utility-004 {
+  @apply hover:text-[var(--ink)];
+}
+
+.contact__utility-005 {
+  @apply mx-2;
+}
+
+.contact__utility-006 {
+  @apply text-[var(--heading-accent)];
+}
+
+.contact__utility-007 {
+  @apply mt-4 text-[clamp(2rem,4.4vw,3rem)] font-bold leading-tight text-[var(--ink)];
+}
+
+.contact__utility-008 {
+  @apply mt-2 max-w-2xl text-base text-[var(--muted)];
+}
+
+.contact__utility-009 {
+  @apply py-12 sm:py-16;
+}
+
+.contact__utility-010 {
+  @apply mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr];
+}
+
+.contact__utility-011 {
+  @apply space-y-4;
+}
+
+.contact__utility-012 {
+  @apply flex items-start gap-4 rounded-[20px] border border-[var(--line)] bg-[var(--mint)]/75 p-5 transition-colors hover:border-[var(--green)];
+}
+
+.contact__utility-013 {
+  @apply grid h-11 w-11 shrink-0 place-items-center rounded-full bg-[var(--green)] text-white;
+}
+
+.contact__utility-014 {
+  @apply text-xs font-extrabold uppercase tracking-[0.14em] text-[var(--green-text)];
+}
+
+.contact__utility-015 {
+  @apply mt-1 text-xl font-bold text-[var(--heading-accent)];
+}
+
+.contact__utility-016 {
+  @apply mt-1 text-xs text-[var(--muted)];
+}
+
+.contact__utility-017 {
+  @apply flex items-start gap-4 rounded-[20px] border border-[var(--line)] bg-[var(--surface-card)] p-5 transition-colors hover:border-[var(--green)];
+}
+
+.contact__utility-018 {
+  @apply grid h-11 w-11 shrink-0 place-items-center rounded-full bg-[var(--mint)] text-[var(--green-text)];
+}
+
+.contact__utility-019 {
+  @apply min-w-0;
+}
+
+.contact__utility-020 {
+  @apply mt-1 break-all text-lg font-bold text-[var(--heading-accent)];
+}
+
+.contact__utility-021 {
+  @apply flex items-start gap-4 rounded-[20px] border border-[var(--line)] bg-[var(--surface-card)] p-5;
+}
+
+.contact__utility-022 {
+  @apply mt-1 text-lg font-bold text-[var(--heading-accent)];
+}
+
+.contact__utility-023 {
+  @apply rounded-[20px] border border-white/10 bg-[var(--deep)] p-6 text-white;
+}
+
+.contact__utility-024 {
+  @apply text-lg font-bold;
+}
+
+.contact__utility-025 {
+  @apply mt-1 text-sm text-emerald-100;
+}
+
+.contact__utility-026 {
+  @apply mt-4 inline-flex min-h-10 items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-bold text-[#064E3B] hover:bg-emerald-50;
+}
+
+.contact__utility-027 {
+  @apply space-y-5 rounded-[24px] border border-[var(--line)] bg-[var(--surface-card)] p-6 shadow-sm sm:p-8;
+}
+
+.contact__utility-028 {
+  @apply text-xs font-extrabold uppercase tracking-[0.18em] text-[var(--green-text)];
+}
+
+.contact__utility-029 {
+  @apply mt-1 text-2xl font-bold text-[var(--ink)];
+}
+
+.contact__utility-030 {
+  @apply mt-1 text-sm text-[var(--muted)];
+}
+
+.contact__utility-031 {
+  @apply flex flex-col gap-1.5;
+}
+
+.contact__utility-032 {
+  @apply text-xs font-bold text-[var(--heading-accent)];
+}
+
+.contact__utility-033 {
+  @apply text-xs font-medium text-red-700 dark:text-red-300;
+}
+
+.contact__utility-035 {
+  @apply flex items-start gap-2.5 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm font-medium text-amber-900 dark:border-amber-700/60 dark:bg-amber-950/60 dark:text-amber-200;
+}
+
+.contact__utility-036 {
+  @apply mt-0.5 shrink-0;
+}
+
+.contact__utility-037 {
+  @apply flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--green)] px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-[var(--deep)];
+}
+
+.contact__utility-038 {
+  @apply space-y-3 rounded-2xl border border-[var(--green)]/40 bg-[var(--mint)] p-4;
+}
+
+.contact__utility-039 {
+  @apply flex items-center justify-between gap-2;
+}
+
+.contact__utility-040 {
+  @apply text-xs font-extrabold uppercase tracking-[0.14em] text-[var(--heading-accent)];
+}
+
+.contact__utility-041 {
+  @apply text-xs font-bold text-[var(--muted)] underline hover:text-[var(--ink)];
+}
+
+.contact__utility-042 {
+  @apply whitespace-pre-wrap rounded-xl border border-[var(--line)] bg-[var(--surface-elevated)] p-3 font-sans text-xs leading-relaxed text-[var(--ink)];
+}
+
+.contact__utility-043 {
+  @apply flex flex-wrap gap-2.5;
+}
+
+.contact__utility-044 {
+  @apply inline-flex min-h-11 flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[var(--green)] px-5 py-2.5 text-sm font-bold text-white hover:bg-[var(--deep)];
+}
+
+.contact__utility-045 {
+  @apply inline-flex min-h-11 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-[var(--line)] bg-[var(--surface-card)] px-4 py-2.5 text-xs font-bold text-[var(--heading-accent)] hover:bg-[var(--cream)];
+}
+
+.contact__utility-046 {
+  @apply text-[var(--green-text)];
+}
+
+.contact__utility-047 {
+  @apply !border-red-500 dark:!border-red-400;
+}
+
+.contact__utility-048 {
+  @apply resize-y;
+}

@@ -1,0 +1,113 @@
+@reference "../../index.css";
+
+.footer__utility-001 {
+  @apply border-t border-white/10 bg-[var(--deep)] text-white;
+}
+
+.footer__utility-002 {
+  @apply mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-2 lg:grid-cols-4;
+}
+
+.footer__utility-003 {
+  @apply inline-flex items-center text-left;
+}
+
+.footer__utility-004 {
+  @apply mt-4 max-w-[250px] text-sm leading-relaxed text-emerald-100;
+}
+
+.footer__utility-005 {
+  @apply mt-5;
+}
+
+.footer__utility-006 {
+  @apply text-xs font-bold uppercase tracking-[0.16em] text-[var(--gold-2)];
+}
+
+.footer__utility-007 {
+  @apply mt-2 inline-flex flex-wrap gap-1.5;
+}
+
+.footer__utility-008 {
+  @apply h-2.5 w-2.5 rounded-full border border-white/40;
+}
+
+.footer__utility-009 {
+  @apply text-sm font-bold text-[var(--gold-2)];
+}
+
+.footer__utility-010 {
+  @apply mt-3 space-y-2 text-sm text-emerald-100;
+}
+
+.footer__utility-011 {
+  @apply transition-colors hover:text-white;
+}
+
+.footer__utility-012 {
+  @apply mt-3 space-y-3 text-sm text-emerald-100;
+}
+
+.footer__utility-013 {
+  @apply flex items-start gap-2.5 transition-colors hover:text-white;
+}
+
+.footer__utility-014 {
+  @apply mt-0.5 shrink-0 text-[var(--gold-2)];
+}
+
+.footer__utility-015 {
+  @apply break-all;
+}
+
+.footer__utility-016 {
+  @apply flex items-start gap-2.5;
+}
+
+.footer__utility-017 {
+  @apply border-t border-white/15;
+}
+
+.footer__utility-018 {
+  @apply mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-5 text-center text-xs text-emerald-100 sm:flex-row sm:px-6 sm:text-left;
+}
+
+.footer__utility-019 {
+  @apply flex flex-wrap items-center justify-center gap-x-4 gap-y-1 sm:justify-end;
+}
+
+.footer__utility-020 {
+  @apply relative;
+}
+
+.footer__utility-021 {
+  @apply cursor-pointer list-none underline decoration-white/30 underline-offset-2 hover:text-white;
+}
+
+.footer__utility-022 {
+  @apply mt-2 rounded-xl border border-white/15 bg-[var(--deep-2)] p-3 text-left text-[11px] leading-relaxed text-emerald-100 sm:absolute sm:bottom-full sm:right-0 sm:mb-2 sm:w-72 sm:shadow-xl;
+}
+
+.footer__utility-023 {
+  @apply font-bold text-[var(--gold-2)];
+}
+
+.footer__utility-024 {
+  @apply mt-1.5 space-y-1.5;
+}
+
+.footer__utility-025 {
+  @apply underline decoration-white/30 hover:text-white;
+}
+
+.footer__utility-026 {
+  @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors;
+}
+
+.footer__utility-027 {
+  @apply bg-white text-[#064E3B];
+}
+
+.footer__utility-028 {
+  @apply bg-white/10 text-emerald-100 hover:bg-white/20;
+}

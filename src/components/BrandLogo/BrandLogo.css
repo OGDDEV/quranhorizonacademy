@@ -1,0 +1,73 @@
+@reference "../../index.css";
+
+.brandlogo__utility-001 {
+  @apply shrink-0;
+}
+
+.brandlogo__utility-002 {
+  @apply inline-flex min-w-0 items-center whitespace-nowrap shrink-0;
+}
+
+.brandlogo__utility-003 {
+  @apply font-bold tracking-tight leading-none;
+}
+
+.brandlogo__utility-004 {
+  @apply font-semibold;
+}
+
+.brand-logo__mark-default {
+  @apply h-9 w-9;
+}
+
+.brand-logo__mark--sm {
+  @apply h-8 w-8;
+}
+
+.brand-logo__mark--md {
+  @apply h-8 w-8 sm:h-10 sm:w-10;
+}
+
+.brand-logo__mark--lg {
+  @apply h-11 w-11;
+}
+
+.brand-logo__gap--sm {
+  @apply gap-2;
+}
+
+.brand-logo__gap--md {
+  @apply gap-2 sm:gap-2.5;
+}
+
+.brand-logo__gap--lg {
+  @apply gap-3;
+}
+
+.brand-logo__size--sm {
+  @apply text-[15px];
+}
+
+.brand-logo__size--md {
+  @apply text-[13.5px] min-[375px]:text-[15px] sm:text-[18px];
+}
+
+.brand-logo__size--lg {
+  @apply text-lg sm:text-xl;
+}
+
+.brand-logo__primary--dark {
+  @apply text-white;
+}
+
+.brand-logo__primary--light {
+  @apply text-[var(--heading-accent)];
+}
+
+.brand-logo__accent--dark {
+  @apply text-[var(--gold-2)];
+}
+
+.brand-logo__accent--light {
+  @apply text-[var(--green-text)];
+}

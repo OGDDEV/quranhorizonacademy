@@ -1,0 +1,135 @@
+@reference "../../index.css";
+
+@import "../page-shell.css";
+
+.faq__utility-001 {
+  @apply border-b border-[var(--line)] bg-gradient-to-b from-[var(--hero-from)] to-[var(--surface)] py-12 sm:py-16;
+}
+
+.faq__utility-002 {
+  @apply mx-auto max-w-4xl px-4 sm:px-6;
+}
+
+.faq__utility-003 {
+  @apply text-xs font-semibold text-[var(--muted)];
+}
+
+.faq__utility-004 {
+  @apply hover:text-[var(--ink)];
+}
+
+.faq__utility-005 {
+  @apply mx-2;
+}
+
+.faq__utility-006 {
+  @apply text-[var(--heading-accent)];
+}
+
+.faq__utility-007 {
+  @apply mt-4 text-[clamp(2rem,4.4vw,3rem)] font-bold leading-tight text-[var(--ink)];
+}
+
+.faq__utility-008 {
+  @apply mt-2 text-base text-[var(--muted)];
+}
+
+.faq__utility-009 {
+  @apply mt-6 inline-flex flex-wrap items-center gap-1 rounded-xl border border-[var(--line)] bg-[var(--mint)] p-1;
+}
+
+.faq__utility-010 {
+  @apply py-12 sm:py-16;
+}
+
+.faq__utility-011 {
+  @apply space-y-3;
+}
+
+.faq__utility-012 {
+  @apply flex min-h-14 w-full items-center justify-between gap-4 px-5 py-4 text-left;
+}
+
+.faq__utility-013 {
+  @apply block text-xs font-bold uppercase tracking-[0.14em] text-[var(--green-text)];
+}
+
+.faq__utility-014 {
+  @apply mt-0.5 block font-bold text-[var(--ink)];
+}
+
+.faq__utility-015 {
+  @apply px-5 pb-5 text-[15px] leading-relaxed text-[var(--muted)];
+}
+
+.faq__utility-016 {
+  @apply mt-10 flex flex-wrap items-center justify-between gap-4 rounded-[22px] border border-[var(--line)] bg-[var(--cream)] p-6;
+}
+
+.faq__utility-017 {
+  @apply text-xl font-bold text-[var(--ink)];
+}
+
+.faq__utility-018 {
+  @apply mt-1 text-sm text-[var(--muted)];
+}
+
+.faq__utility-019 {
+  @apply flex flex-wrap gap-3;
+}
+
+.faq__utility-020 {
+  @apply inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-full border border-[var(--line)] bg-[var(--surface-card)] px-5 py-2.5 text-sm font-bold text-[var(--heading-accent)] hover:bg-[var(--mint)];
+}
+
+.faq__utility-021 {
+  @apply text-[var(--green-text)];
+}
+
+.faq__utility-022 {
+  @apply inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-full bg-[var(--green)] px-5 py-2.5 text-sm font-bold text-white hover:bg-[var(--deep)];
+}
+
+.faq__utility-023 {
+  @apply whitespace-nowrap rounded-lg px-3.5 py-2 text-xs font-bold transition-colors;
+}
+
+.faq__utility-024 {
+  @apply bg-[var(--green)] text-white shadow-sm;
+}
+
+.faq__utility-025 {
+  @apply text-[var(--heading-accent)] hover:bg-[var(--surface-card)];
+}
+
+.faq__utility-026 {
+  @apply overflow-hidden rounded-2xl border transition-colors;
+}
+
+.faq__utility-027 {
+  @apply border-[var(--green)] bg-[var(--mint)]/75;
+}
+
+.faq__utility-028 {
+  @apply border-[var(--line)] bg-[var(--surface-card)];
+}
+
+.faq__utility-029 {
+  @apply grid h-8 w-8 shrink-0 place-items-center rounded-full transition-colors;
+}
+
+.faq__utility-030 {
+  @apply bg-[var(--green)] text-white;
+}
+
+.faq__utility-031 {
+  @apply bg-[var(--mint)] text-[var(--green-text)];
+}
+
+.faq__utility-032 {
+  @apply transition-transform duration-200;
+}
+
+.faq__utility-033 {
+  @apply rotate-180;
+}

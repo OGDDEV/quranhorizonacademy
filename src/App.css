@@ -1,38 +1,54 @@
-.App {
-  text-align: center;
+@reference "./index.css";
+
+
+.app__utility-001 {
+  @apply mx-auto max-w-3xl px-4 py-20 text-center sm:px-6;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app__utility-002 {
+  @apply text-xs font-extrabold uppercase tracking-[0.2em] text-[var(--green-text)];
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.app__utility-003 {
+  @apply mt-3 text-3xl font-bold text-[var(--ink)] sm:text-4xl;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.app__utility-004 {
+  @apply mt-3 text-base text-[var(--muted)];
 }
 
-.App-link {
-  color: #61dafb;
+.app__utility-005 {
+  @apply mt-7 flex flex-wrap justify-center gap-3;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.app__utility-006 {
+  @apply inline-flex min-h-11 items-center gap-2 rounded-full bg-[var(--green)] px-5 py-2.5 text-sm font-bold text-white hover:bg-[var(--deep)];
+}
+
+.app__utility-007 {
+  @apply inline-flex min-h-11 items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--surface-card)] px-5 py-2.5 text-sm font-bold text-[var(--heading-accent)] hover:bg-[var(--mint)];
+}
+
+.app__utility-008 {
+  @apply flex min-h-screen flex-col overflow-x-clip bg-[var(--surface)] text-[var(--ink)];
+}
+
+.app__utility-009 {
+  @apply flex-1;
+}
+
+.app__utility-010 {
+  @apply mx-auto max-w-7xl px-4 py-16 text-center text-sm font-semibold text-[var(--muted)] sm:px-6;
+}
+
+.app__utility-011 {
+  @apply fixed bottom-5 right-5 z-50 grid h-11 w-11 place-items-center rounded-full bg-[var(--deep)] text-white shadow-xl ring-2 ring-[var(--gold)] transition-all duration-200 hover:bg-[var(--green)];
+}
+
+.app__utility-012 {
+  @apply pointer-events-auto scale-100 opacity-100;
+}
+
+.app__utility-013 {
+  @apply pointer-events-none scale-90 opacity-0;
 }

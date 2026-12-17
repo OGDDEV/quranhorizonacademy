@@ -1,0 +1,6 @@
+{
+  "name": "Quran Horizon Academy",
+  "description": "A dedicated online and in-person academy for Quran reading, memorisation (Hifz), Tajweed, and Arabic language education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

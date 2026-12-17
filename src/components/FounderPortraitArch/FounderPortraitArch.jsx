@@ -1,3 +1,5 @@
+import { MEDIA_ASSETS } from "../../data/academyData";
+import { ResponsivePicture } from "../ResponsivePicture/ResponsivePicture";
 import "./FounderPortraitArch.css";
 export function FounderPortraitArch({
   className = ""
@@ -13,9 +15,12 @@ export function FounderPortraitArch({
   />
 
       <div className="founderportraitarch__utility-003 arch">
-        <div className="founderportraitarch__utility-004">
-          <span>Founder photo coming soon</span>
-        </div>
+        <ResponsivePicture
+    asset={MEDIA_ASSETS.founder}
+    sizes="(min-width: 640px) 360px, 85vw"
+    alt="Founder of Quran Horizon Academy"
+    className="founderportraitarch__utility-004"
+  />
         <div
     className="founderportraitarch__utility-005 arch-sm"
     aria-hidden="true"

@@ -5,7 +5,6 @@
 /.aistudio
 /dist
 /public/assets/aistudio/
-/public/assets/media/founder-portrait-*
 /.pnp
 .pnp.js
 

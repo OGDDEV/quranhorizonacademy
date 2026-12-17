@@ -67,6 +67,14 @@ export const MEDIA_ASSETS = {
     width: 400,
     height: 308
   },
+  founder: {
+    src: "/assets/media/founder-portrait-720.webp",
+    avifSrcSet: "/assets/media/founder-portrait-480.avif 480w, /assets/media/founder-portrait-720.avif 720w",
+    webpSrcSet: "/assets/media/founder-portrait-480.webp 480w, /assets/media/founder-portrait-720.webp 720w",
+    fallbackSrcSet: "/assets/media/founder-portrait-720.webp 720w",
+    width: 720,
+    height: 1080
+  }
 };
 
 export const IMAGE_CREDITS = [
